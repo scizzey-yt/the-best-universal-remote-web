@@ -1,6 +1,6 @@
 <div align="center">
 
-![The Best Universal Remote Holiday Edition](https://scizzey-yt.github.io/the-best-universal-remote-web/banner.svg)
+![The Best Universal Remote Holiday Edition](https://scizzey-yt.github.io/the-best-universal-remote-web/social-preview.png)
 
 # The Best Universal Remote
 
