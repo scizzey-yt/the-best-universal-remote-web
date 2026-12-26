@@ -1,57 +1,44 @@
 <div align="center">
 
-![The Best Universal Remote — Holiday Edition](https://scizzey-yt.github.io/the-best-universal-remote-web/banner.svg)
+![The Best Universal Remote Holiday Edition](https://scizzey-yt.github.io/the-best-universal-remote-web/banner.svg)
 
 # The Best Universal Remote
 
-**Holiday Edition** · Roku remote for Windows, Android and web
-
-[Open the website](https://scizzey-yt.github.io/the-best-universal-remote-web/) · [Download Windows EXE](https://github.com/scizzey-yt/the-best-universal-remote-web/raw/main/TheBestUniversalRemote.exe) · [Download Android APK](https://github.com/scizzey-yt/the-best-universal-remote-web/raw/main/TheBestUniversalRemote.apk)
+[Open website](https://scizzey-yt.github.io/the-best-universal-remote-web/) · [Windows EXE](https://github.com/scizzey-yt/the-best-universal-remote-web/releases/download/v2.0.0/TheBestUniversalRemote.exe) · [Android APK](https://github.com/scizzey-yt/the-best-universal-remote-web/releases/download/v2.0.0/TheBestUniversalRemote.apk)
 
 </div>
 
-## Use the remote
+## Connect to Roku
 
-1. Open the app and connect your device to the same Wi-Fi as your Roku.
+1. Connect your phone or PC to the same Wi-Fi as your Roku.
 2. On Roku, open **Settings → System → Advanced system settings → Control by mobile apps** and allow mobile control.
-3. In **Devices**, enter the Roku's local IP address from **Settings → Network → About**.
-4. Use **Remote**, **TV inputs**, **Keyboard** and **Channels** to control your Roku. Pin channels for quick access.
+3. Open **Devices** in the app and enter the Roku IP shown under **Settings → Network → About** on your Roku.
+4. Use **Remote**, **TV inputs**, **Keyboard** and **Channels**. Pin a channel to keep it handy.
 
 ## Use the website
 
-Open the [website](https://scizzey-yt.github.io/the-best-universal-remote-web/) on your Windows PC. Keep the Windows app open on the same PC to connect to your Roku. If your browser asks for local network access, allow it to use the remote.
+Open the [website](https://scizzey-yt.github.io/the-best-universal-remote-web/) on Windows and keep the Windows app running on the same PC. Allow local network access if your browser asks.
 
-## App features
+## Customize and share
 
-- Christmas theme and optional sound effects in **Settings**
-- Channel shortcuts with Roku channel artwork
-- Keyboard navigation with arrows, Enter and Escape
-- Windows screen sharing to a phone on the same network
-- System casting controls on supported Windows and Android devices
-- A hidden holiday surprise in the logo
+- Open **Settings** to change the Christmas theme, sounds and remote layout.
+- On Windows, open **Screen sharing** and start sharing to view the PC screen on a phone on the same network. Stop sharing when finished. Anyone with the viewer link can see the screen while sharing.
+- Use the system casting option to select a compatible display. Availability depends on your device and TV.
+- On Android, long-press the app icon for shortcuts. On Windows, launch with --devices, --channels or --settings.
+- Use arrow keys, Enter and Escape for keyboard navigation. Tap the logo five times for a holiday surprise.
 
-On Android, long-press the app icon for shortcuts. On Windows, launch the app with `--devices`, `--channels` or `--settings`.
+Roku is the supported direct remote platform. TV power, volume, inputs and casting depend on hardware. Google TV and Fire TV do not have direct remote integration. The Android APK is debug-signed for testing.
 
 ## Screenshots
 
-### Windows app
+### Windows
 ![Windows app](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/windows.jpg)
 
 ### Remote
-![Remote screen](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/remote.png)
+![Remote](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/remote.png)
 
 ### Channels
-![Channel shortcuts](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/channels.png)
+![Channels](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/channels.png)
 
 ### Settings
-![Settings screen](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/settings.png)
-
-## Compatibility
-
-Roku is the supported remote-control platform. Power, volume, inputs and casting depend on your hardware. Google TV, Fire TV and other TV platforms do not have direct remote integrations yet. The Android APK is debug-signed for testing.
-
-## Credits
-
-Created by **Talha (scizzey-yt)**, a teen developer, with a little help from AI.
-
-Roku is a trademark of Roku, Inc. This project is independent.
+![Settings](https://scizzey-yt.github.io/the-best-universal-remote-web/screenshots/settings.png)
