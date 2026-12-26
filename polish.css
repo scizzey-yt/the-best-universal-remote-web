@@ -1,0 +1,111 @@
+
+/* Winter workspace */
+body.holiday:not(.light) main{
+ background:radial-gradient(ellipse at 80% 0%,#513077 0%,transparent 34%),
+ radial-gradient(ellipse at 15% 44%,#281843 0%,transparent 48%),#130d23;
+}
+body.holiday:not(.light) .sidebar{
+ background:linear-gradient(165deg,#342052 0%,#211338 48%,#180f2a 100%);
+ border-color:#543771;
+}
+.sidebar .brand{padding:8px 3px}
+.brand img{border-radius:15px;transition:transform .3s,filter .3s}
+.brand:hover img{transform:rotate(-7deg) scale(1.06);filter:drop-shadow(0 0 15px #c884ff88)}
+.sidebar button{transition:background .22s,transform .22s,border-color .22s}
+.sidebar button:hover{transform:translateX(3px)}
+body.holiday:not(.light) .sidebar button.active{
+ background:linear-gradient(110deg,#57327c,#392153);
+ border-color:#79519c;box-shadow:inset 3px 0 #f5d28b,0 5px 18px #10091f44;
+}
+.header-divider{height:17px;width:1px;background:var(--line);margin:0 3px}
+.edition-label{font-size:11px;letter-spacing:1.1px;text-transform:uppercase;color:var(--mint)}
+.device-pill.is-connected .dot{background:#83e6b5}
+body.holiday:not(.light) .device-pill.is-connected{border-color:#638a76;color:#b7f5d3}
+.device-pill:not(.is-connected):before{content:'';width:7px;height:7px;background:#d6a365;border-radius:50%;box-shadow:0 0 10px #d6a36566}
+#content{max-width:1320px}
+#content>.intro,#content>.card,#content>.dashboard,#content>.bridge-card,#content>.holiday-hero{
+ animation:panel-enter .38s cubic-bezier(.2,.7,.25,1) both;
+}
+#content>.holiday-hero{animation-delay:.035s}
+#content>.dashboard{animation-delay:.07s}
+@keyframes panel-enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.holiday-hero{
+ min-height:205px;padding:24px 28px;border-color:#9166ad;
+ background:radial-gradient(ellipse at 78% 42%,#9252ad 0%,transparent 40%),
+ linear-gradient(115deg,#352052,#5d3081 60%,#30204d);
+ isolation:isolate;
+}
+.holiday-hero:after{
+ content:'';position:absolute;z-index:-1;inset:-80%;
+ background:linear-gradient(110deg,transparent 42%,#ffe5a51c 49%,transparent 56%);
+ transform:translateX(-55%);animation:hero-shimmer 12s ease-in-out infinite;
+ pointer-events:none;
+}
+@keyframes hero-shimmer{0%,65%{transform:translateX(-55%)}90%,100%{transform:translateX(55%)}}
+.holiday-hero h2{font-size:clamp(28px,3.1vw,43px);line-height:1.08;letter-spacing:-1.7px}
+.holiday-hero p{font-size:14px;color:#f0ddf8}
+.holiday-hero img{width:min(42%,410px);height:180px;filter:drop-shadow(0 12px 16px #180c2c55);animation:float-scene 5s ease-in-out infinite}
+@keyframes float-scene{50%{transform:translateY(-5px)}}
+body.holiday:not(.light) .hero-action,.hero-action{
+ display:inline-flex;align-items:center;gap:10px;margin-top:14px;
+ padding:8px 13px;border:1px solid #f3cf88;border-radius:20px;
+ color:#32203c;background:linear-gradient(135deg,#ffe7ac,#edb765);font-weight:750;font-size:12px;
+}
+body.holiday:not(.light) .hero-action:hover{background:#ffeab7;border-color:#fff1c3}
+.hero-action span{font-size:16px;line-height:1;transition:transform .2s}
+.hero-action:hover span{transform:translateX(3px)}
+body.holiday:not(.light) .card{
+ background:linear-gradient(145deg,#35234f,#231535);
+ border-color:#60427a;box-shadow:0 16px 36px #0c061a55,inset 0 1px #ffffff0b;
+}
+.card{transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:#765197}
+button{transition:transform .16s,background .2s,border-color .2s,box-shadow .2s}
+button:active{transform:scale(.95)}
+body.holiday:not(.light) .pad .ok{box-shadow:0 0 24px #f6c57942,0 4px 12px #10082088}
+.bridge-card{
+ display:flex;gap:15px;align-items:flex-start;margin-bottom:18px;padding:20px;
+ border:1px solid var(--line);border-radius:20px;background:var(--panel);
+}
+body.holiday:not(.light) .bridge-card{background:linear-gradient(120deg,#382250,#251737);border-color:#795693}
+.bridge-icon{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:13px;background:#51336d;color:#ffe1a3}
+.bridge-copy{min-width:0}.bridge-copy h2{margin-top:7px}
+.bridge-copy p[data-state=online]{color:#8ce6b6}
+.bridge-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:13px}
+.download-link{display:inline-block;text-decoration:none;font-weight:750;color:var(--mint);padding:9px 0}
+.bridge-actions button{padding:8px 12px;font-size:13px}
+#winter-sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:4;display:none;contain:strict}
+body.holiday:not(.snow-off) #winter-sky{display:block}
+#winter-sky .flake{
+ position:absolute;top:-7vh;left:var(--x);width:var(--size);height:var(--size);
+ border-radius:50%;background:#fff5ff;opacity:var(--opacity);
+ box-shadow:0 0 6px #e6caff88;
+ animation:snow-drift var(--duration) linear var(--delay) infinite;
+}
+#winter-sky .flake.symbol{width:auto;height:auto;background:none;box-shadow:none;color:#f8e9ff;font-size:var(--size);line-height:1}
+@keyframes snow-drift{
+ 0%{transform:translate3d(0,-3vh,0) rotate(0deg)}
+ 35%{transform:translate3d(calc(var(--drift) * .35),38vh,0) rotate(100deg)}
+ 70%{transform:translate3d(calc(var(--drift) * .8),78vh,0) rotate(220deg)}
+ 100%{transform:translate3d(var(--drift),115vh,0) rotate(310deg)}
+}
+body.motion-paused #winter-sky .flake{animation-play-state:paused}
+@media(max-width:740px){
+ .edition-label,.header-divider{display:none}
+ .holiday-hero{min-height:145px;padding:16px;gap:3px}
+ .holiday-hero h2{font-size:clamp(22px,6vw,30px);letter-spacing:-1px}
+ .holiday-hero p{font-size:11px}
+ .holiday-hero img{height:110px;width:37%}
+ .hero-action{margin-top:8px;padding:6px 9px;font-size:10px}
+ .sidebar button:hover{transform:none}
+ .bridge-card{padding:15px;gap:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ #winter-sky{display:none!important}
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+body.holiday:not(.light) .sidebar button{border-color:transparent;background:transparent}
+body.holiday:not(.light) .sidebar button.active{border-color:#79519c;background:linear-gradient(110deg,#57327c,#392153)}
+body.holiday:not(.light) .sidebar button:hover{background:#45285e;border-color:#694586}
+@media(min-width:741px){.sidebar .brand{margin-bottom:4px}.sidebar button{min-height:42px}}
